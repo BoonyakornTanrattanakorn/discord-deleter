@@ -1,7 +1,7 @@
 # Discord Message Deleter
 
 - Have you ever get your discord hacked and sent crypto scam messages to everything and everyone?
-- If so, the this is for you.
+- If so, then this is for you.
 
 **Disclaimer**
 - You might get banned by discord for this so, use at your own risk.
